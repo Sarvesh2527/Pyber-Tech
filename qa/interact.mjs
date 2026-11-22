@@ -90,11 +90,11 @@ const subj = await p.$eval('.preview__meta dd:nth-of-type(1)', (e) => e.textCont
 check('preview lists chosen areas', body.includes('- Web app or SaaS') && body.includes('- Mobile app'));
 check('preview includes details', body.includes('Name: Asha Rao') && body.includes('Company: Northwind Labs') && body.includes('Web address: northwind.example') && body.includes('Launching in six weeks.'));
 const href = await p.$eval('.brief__primary .btn:not(.btn--ghost)', (a) => a.getAttribute('href'));
-check('mailto goes to techpyber@gmail.com', href.startsWith('mailto:techpyber@gmail.com?subject='));
+check('mailto goes to hii@pybersolutions.tech', href.startsWith('mailto:hii@pybersolutions.tech?subject='));
 check('mailto body uses CRLF', href.includes('%0D%0A') && !/%0A(?<!%0D%0A)/.test(href.replace(/%0D%0A/g, '')));
 console.log('      subject:', decodeURIComponent(href.split('subject=')[1].split('&')[0]));
 const gm = await p.$eval('.brief__primary .btn--ghost', (a) => a.getAttribute('href'));
-check('gmail compose url', gm.startsWith('https://mail.google.com/mail/?view=cm') && gm.includes('to=techpyber%40gmail.com'));
+check('gmail compose url', gm.startsWith('https://mail.google.com/mail/?view=cm') && gm.includes('to=hii%40pybersolutions.tech'));
 await shot('brief-filled');
 await p.click('.brief__secondary .link-act:nth-child(1)');
 await wait(500);

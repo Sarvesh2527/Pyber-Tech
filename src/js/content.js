@@ -3,10 +3,11 @@
 
 export const CONFIG = {
   company: 'Pyber Solution',
-  email: 'techpyber@gmail.com',
+  email: 'hii@pybersolutions.tech',
+  founderEmail: 'founder@pybersolutions.tech',
 
-  // Shows the dashed "Team & credentials" slot in the Trust chapter.
-  // Set to false to hide it until you have real, verifiable proof to put there.
+  // Shows the founder contact slot in the Trust chapter.
+  // Set to false to hide the slot if it is not needed.
   showPlaceholders: true,
 
   // e.g. 'within two working days'. Left empty on purpose: no promise is shown.

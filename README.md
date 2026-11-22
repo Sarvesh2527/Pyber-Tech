@@ -2,7 +2,7 @@
 
 One scroll-led page for Pyber Solution: affordable vulnerability assessment and penetration testing (VAPT) for startups and small businesses.
 
-The page answers a visitor's questions in the order they would ask them (eleven of them, from *What is this?* to *How do I start?*) and ends in a quote brief that opens a ready-written email to **techpyber@gmail.com**.
+The page answers a visitor's questions in the order they would ask them (eleven of them, from *What is this?* to *How do I start?*) and ends in a quote brief that opens a ready-written email to **hii@pybersolutions.tech**.
 
 Plain HTML, CSS and JavaScript. No framework, no runtime dependencies, no cookies, no third-party requests. About 130 KB on first load.
 
@@ -39,7 +39,7 @@ The site makes no claim it cannot back up: no customer names, testimonials, cert
 | 6 | **Response time.** Empty on purpose, so no promise is shown. Add e.g. `'within two working days'` only if you will keep it. | `CONFIG.responseTime` |
 | 7 | **Pricing.** Not shown. Nothing is invented. Add a "from" price to the `#start` intro when you are ready. | `src/index.html` → `#start` |
 | 8 | **Domain.** Add the canonical URL, `og:url` and a 1200 × 630 share image (see the `TODO(domain)` comment in `<head>`). | `src/index.html` |
-| 9 | **Contact address.** `techpyber@gmail.com` appears in `CONFIG.email`, the `mailto:` links in `index.html` and the JSON-LD block in `<head>`. If you move to a domain address, replace it in all three. | search `techpyber@gmail.com` |
+| 9 | **Contact address.** `hii@pybersolutions.tech` appears in `CONFIG.email`, the `mailto:` links in `index.html` and the JSON-LD block in `<head>`. The founder address is `founder@pybersolutions.tech`. | search `hii@pybersolutions.tech` and `founder@pybersolutions.tech` |
 | 10 | **Logo.** The mark and the PYBER wordmark are the supplied artwork, pixel for pixel. The second line, **SOLUTION**, is live text standing in for the old "TECH" line until the official Pyber Solution logo exists. To swap in the real one, replace the two `<a class="brand">` blocks (nav and footer) with the official logo file and delete the `.brand__sub` span. | `src/index.html`, `src/assets/logo/` |
 | 11 | **Footer statement.** "Sets no cookies and loads no third-party trackers" is true of this build. If you add analytics, change it. | `src/index.html` → `<footer>` |
 
